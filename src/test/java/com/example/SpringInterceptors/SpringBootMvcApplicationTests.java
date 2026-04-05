@@ -1,4 +1,4 @@
-package com.example.SpringBootMVC;
+package com.example.SpringInterceptors;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

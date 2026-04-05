@@ -1,4 +1,4 @@
-package com.example.SpringBootMVC;
+package com.example.SpringInterceptors;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

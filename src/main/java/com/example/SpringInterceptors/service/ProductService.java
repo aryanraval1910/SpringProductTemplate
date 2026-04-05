@@ -1,7 +1,7 @@
-package com.example.SpringBootMVC.service;
+package com.example.SpringInterceptors.service;
 
-import com.example.SpringBootMVC.model.Product;
-import com.example.SpringBootMVC.repository.ProductRepository;
+import com.example.SpringInterceptors.model.Product;
+import com.example.SpringInterceptors.repository.ProductRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -9,20 +9,14 @@ import java.util.Arrays;
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class ProductService {
 
     private final ProductRepository productRepository;
 
-    public ProductService(ProductRepository productRepository) {
-        this.productRepository = productRepository;
-    }
-
     public List<Product> getProducts() {
-        List<Product> productList = Arrays.asList(new Product(1,"ONE PLUS 11R",40000.00),
-                new Product(2,"Vivo Y21",20000.00),
-                new Product(3,"IPHONE17",180000.00));
-
-        return productList;
+        List<Product> products = productRepository.findAll();
+        return products;
     }
 
     public Product addProduct(Product product) {

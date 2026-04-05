@@ -1,4 +1,4 @@
-package com.example.SpringBootMVC.model;
+package com.example.SpringInterceptors.model;
 
 import jakarta.persistence.*;
 import lombok.*;
